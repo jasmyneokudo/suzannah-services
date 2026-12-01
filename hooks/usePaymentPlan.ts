@@ -37,7 +37,7 @@ export function usePaymentPlan(
     }
 
     if (options.extraRooms && options.extraRooms > 0) {
-      clientPrice += (options.extraRooms < 3 ? 1 : options.extraRooms/3) * 15000; // change back to 35000
+      clientPrice += (options.extraRooms <= 3 ? 1 : options.extraRooms/3) * 35000;
     }
 
     if (options.nightShift && options.extraDays && options.extraDays > 0) {
@@ -49,7 +49,7 @@ export function usePaymentPlan(
     }
 
     if (options.extraDays && options.extraDays > 0) {
-      clientPrice += (options.extraDays <= 2 ? 1 : options.extraDays/2) * 16500; // change back to 22500
+      clientPrice += (options.extraDays <= 2 ? 1 : options.extraDays/2) * 22500;
     }
 
     // increase price if working hours are more than 10 hours
